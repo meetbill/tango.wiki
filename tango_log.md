@@ -1,4 +1,11 @@
+# Log
+<!-- vim-markdown-toc GFM -->
 
+* [1 tango 使用自定义 log](#1-tango-使用自定义-log)
+* [传送门](#传送门)
+
+<!-- vim-markdown-toc -->
+# 1 tango 使用自定义 log
 > https://github.com/godaily/news/blob/aed6c201077fc71df43811c183acd43921bdc9b0/main.go
 ```
     import "github.com/lunny/log"
@@ -22,3 +29,7 @@
     log.Std.SetOutputLevel(log.Lall)
     t := tango.Classic(log.Std)
 ```
+
+# 传送门
+
+[golang web 如何在日志记录 request id](https://www.h5w3.com/182641.html)
