@@ -2,6 +2,7 @@
 <!-- vim-markdown-toc GFM -->
 
 * [1 tango 使用自定义 log](#1-tango-使用自定义-log)
+    * [2 执行函数中打印日志](#2-执行函数中打印日志)
 * [传送门](#传送门)
 
 <!-- vim-markdown-toc -->
@@ -28,6 +29,15 @@
     log.Std.SetOutput(w)
     log.Std.SetOutputLevel(log.Lall)
     t := tango.Classic(log.Std)
+```
+
+## 2 执行函数中打印日志
+
+```
+func (self *Action) Get() interface{} {
+    self.Info("ceshi")
+    return errors.New("something error")
+}
 ```
 
 # 传送门
